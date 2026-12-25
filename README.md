@@ -1,5 +1,13 @@
 # makefun-entries
 
-Free make.fun bounty entries. Each folder contains main.py, LICENSE, README.md and transcripts/build-transcript.md.
+[![make.fun](https://make.fun/badge/u-jefflie-santa-s-backup-reindeer-the-one-line-naming-ec9b84ce.svg)](https://make.fun/bounty/u-jefflie-santa-s-backup-reindeer-the-one-line-naming-ec9b84ce)
+[![rank](https://make.fun/badge/u-jefflie-santa-s-backup-reindeer-the-one-line-naming-ec9b84ce/LiangShiyou/makefun-entries/rank.svg)](https://make.fun/bounty/u-jefflie-santa-s-backup-reindeer-the-one-line-naming-ec9b84ce/leaderboard)
+[![reward](https://make.fun/badge/u-jefflie-santa-s-backup-reindeer-the-one-line-naming-ec9b84ce/LiangShiyou/makefun-entries/reward.svg)](https://make.fun/bounty/u-jefflie-santa-s-backup-reindeer-the-one-line-naming-ec9b84ce)
 
-Entries: alarm-clock, backup-reindeer, cheeseburger, kitchen-perfumery, santa-wrong-gift, toaster.
+Santa's Backup Reindeer entry for make.fun.
+
+## Run it
+
+```sh
+python3 main.py
+```

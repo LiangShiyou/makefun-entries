@@ -1,4 +1,6 @@
-"""Index of make.fun entries. Each entry lives in its own folder with main.py."""
-ENTRIES = ["alarm-clock","backup-reindeer","cheeseburger","kitchen-perfumery","santa-wrong-gift","toaster"]
-if __name__ == "__main__":
-    print("\n".join(ENTRIES))
+line = "Meet Ctrl-Z: Santa's backup reindeer, summoned only when Dasher deletes Christmas and everyone pretends it was planned."
+import os
+os.makedirs("/output", exist_ok=True)
+with open("/output/entry.txt","w",encoding="utf-8") as f:
+    f.write(line)
+print(line)
