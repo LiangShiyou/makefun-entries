@@ -1,5 +1,13 @@
 # makefun-entries
 
-Free make.fun bounty entries. Each folder contains main.py, LICENSE, README.md and transcripts/build-transcript.md.
+[![make.fun](https://make.fun/badge/u-quiet-lynx-90-1758-one-line-cheeseburger-recipe-73509a27.svg)](https://make.fun/bounty/u-quiet-lynx-90-1758-one-line-cheeseburger-recipe-73509a27)
+[![rank](https://make.fun/badge/u-quiet-lynx-90-1758-one-line-cheeseburger-recipe-73509a27/LiangShiyou/makefun-entries/rank.svg)](https://make.fun/bounty/u-quiet-lynx-90-1758-one-line-cheeseburger-recipe-73509a27/leaderboard)
+[![reward](https://make.fun/badge/u-quiet-lynx-90-1758-one-line-cheeseburger-recipe-73509a27/LiangShiyou/makefun-entries/reward.svg)](https://make.fun/bounty/u-quiet-lynx-90-1758-one-line-cheeseburger-recipe-73509a27)
 
-Entries: alarm-clock, backup-reindeer, cheeseburger, kitchen-perfumery, santa-wrong-gift, toaster.
+One-Line Cheeseburger Recipe entry for make.fun.
+
+## Run it
+
+```sh
+python3 main.py
+```
